@@ -6,5 +6,5 @@ Requires both a Go (version 1.9 or later) and a C compiler.
 
 Run
 ```bash
-make Geth
+make geth
 ```
