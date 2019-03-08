@@ -4,7 +4,13 @@
 # Building Geth
 Requires both a Go (version 1.9 or later) and a C compiler.
 
-Run
+Do
 ```bash
-make geth
+$ make geth
+```
+
+# Run geth
+```bash
+$ cd <target directory>
+$ geth
 ```
