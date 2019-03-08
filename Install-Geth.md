@@ -12,5 +12,5 @@ $ make geth
 # Run geth
 ```bash
 $ cd <target directory>
-$ geth
+$ build/bin/geth
 ```
