@@ -26,4 +26,5 @@ Welcome to the ghost-relay wiki!
 1. [Essential Commands](https://github.com/twodude/ghost-relay/wiki/Use-Geth)
 
 
-# [References](https://github.com/twodude/ghost-relay/wiki/References)
+# References
+* [References](https://github.com/twodude/ghost-relay/wiki/References)
