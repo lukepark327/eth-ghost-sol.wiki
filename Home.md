@@ -17,7 +17,8 @@ Welcome to the ghost-relay wiki!
 
 ## Run Private Blockchain
 
-1. [Run Private Network](https://github.com/twodude/ghost-relay/wiki/Run-Private-Network)
+1. [Run Private Network](https://github.com/twodude/ghost-relay/wiki/Run-Private-Network)   
+    1. [(TBA) Connect Nodes](https://github.com/twodude/ghost-relay/wiki/Connect-Private-Blockchain)
 2. [Run Mist](https://github.com/twodude/ghost-relay/wiki/Run-Mist)
 
 
