@@ -10,7 +10,7 @@ because this is an alternate version of another formula.
 Do
 
 ```bash
-echo 'export PATH="/usr/local/opt/go@1.9/bin:$PATH"' >> ~/.bash_profile
+$ echo 'export PATH="/usr/local/opt/go@1.9/bin:$PATH"' >> ~/.bash_profile
 ```
 
 # Trouble Shootings
