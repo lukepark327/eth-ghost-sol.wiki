@@ -25,6 +25,9 @@ Welcome to the ghost-relay wiki!
 
 1. [Essential Commands](https://github.com/twodude/ghost-relay/wiki/Use-Geth)
 
+## Use Mist
+
+1. [Run Multiple Private Blockchain](https://github.com/twodude/ghost-relay/wiki/Run-Multiple-Private-Blockchain)
 
 # References
 * [References](https://github.com/twodude/ghost-relay/wiki/References)
