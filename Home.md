@@ -19,3 +19,8 @@ Welcome to the ghost-relay wiki!
 
 1. [Run Private Network](https://github.com/twodude/ghost-relay/wiki/Run-Private-Network)
 2. [Run Mist](https://github.com/twodude/ghost-relay/wiki/Run-Mist)
+
+
+## Use Geth
+
+1. [Essential Commands](https://github.com/twodude/ghost-relay/wiki/Use-Geth)
