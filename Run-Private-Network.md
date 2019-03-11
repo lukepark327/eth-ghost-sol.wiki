@@ -10,5 +10,5 @@ $ build/bin/geth --datadir ./ethereum/data/ init ./ethereum/data/genesis/first.j
 with a customized genesis block.
 
 ```bash
-$ build/bin/geth --datadir ./ethereum/data/ --networkid 950327 console
+$ build/bin/geth --datadir ./ethereum/data/ --networkid 950327 --port 33333 console
 ```
