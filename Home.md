@@ -30,5 +30,9 @@ Welcome to the ghost-relay wiki!
 
 TBA
 
+## Make Your Own Blockchain
+
+1. [Adjust Block Difficulty](https://hackernoon.com/how-to-reduce-block-difficulty-in-ethereum-private-testnet-2ad505609e82)
+
 # References
 * [References](https://github.com/twodude/ghost-relay/wiki/References)
