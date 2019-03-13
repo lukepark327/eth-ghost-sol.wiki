@@ -1,0 +1,1 @@
+[TBA](https://hackernoon.com/how-to-reduce-block-difficulty-in-ethereum-private-testnet-2ad505609e82)
