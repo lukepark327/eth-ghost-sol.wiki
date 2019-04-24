@@ -30,6 +30,10 @@ Welcome to the ghost-relay wiki!
 
 TBA
 
+## Debug Geth with VS Code
+
+1. [A-to-Z](https://github.com/twodude/go-ethereum/blob/master/docs/debugWithVSCode.md)
+
 ## Make Your Own Blockchain
 
 1. [Adjust Block Difficulty](https://github.com/twodude/ghost-relay/wiki/Adjust-Block-Difficulty)
