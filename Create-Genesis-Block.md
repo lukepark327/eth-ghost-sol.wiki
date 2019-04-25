@@ -15,8 +15,7 @@ first.json:
     "difficulty": "20",
     "gasLimit": "2100000",
     "alloc": {
-        "2f7829e932654d1d32ca10c6ab66350e92d21f89": { "balance": "30000000000000" }
+        "29da13e995efac76e10f36e40f4736c64ebf0048": { "balance": "60000000000000000000" }
     }
 }
 ```
-
