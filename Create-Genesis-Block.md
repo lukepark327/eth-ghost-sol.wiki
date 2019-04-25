@@ -1,8 +1,6 @@
 ```bash
-$ cd ethereum/data
-$ mkdir genesis
-$ cd genesis
-$ vi first.json
+$ mkdir ethereum/data/genesis
+$ vi ethereum/data/genesis/first.json
 ```
 
 first.json:
@@ -21,5 +19,4 @@ first.json:
     }
 }
 ```
-
 
