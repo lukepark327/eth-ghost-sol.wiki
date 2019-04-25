@@ -1,7 +1,7 @@
 # Set Genesis Block
 
 ```bash
-$ touch genesis/first.json
+$ touch ethereum/data/genesis/first.json
 $ build/bin/geth --datadir ./ethereum/data/ init ./ethereum/data/genesis/first.json 
 ```
 
