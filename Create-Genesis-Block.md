@@ -1,3 +1,11 @@
+```bash
+$ cd ethereum/data
+$ mkdir genesis
+$ cd genesis
+$ vi first.json
+```
+
+first.json:
 ```JSON
 {
     "config": {
