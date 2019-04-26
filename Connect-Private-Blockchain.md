@@ -1,3 +1,12 @@
-# TBA
+TBA
 
-* See https://medium.com/pocs/ethereum01-02-이더리움-프라이빗-블록체인-구축-여러-노드들을-연결-144f1ccc32d0
+# First Chain's console
+```bash
+> admin.nodeInfo.enode
+"enode://2435dd1fac9381c2715cc570c8699308a00a38549edffca5de14ab8c209fd7b1ac129d206a6d418571b71f732cc9cfce6e1e6328665cea7d0bdffd0f156462a5@[::]:31111?discport=0"
+```
+
+# Second Chain's console
+```bash
+> admin.addPeer("enode://2435dd1fac9381c2715cc570c8699308a00a38549edffca5de14ab8c209fd7b1ac129d206a6d418571b71f732cc9cfce6e1e6328665cea7d0bdffd0f156462a5@[::]:31111")
+```
