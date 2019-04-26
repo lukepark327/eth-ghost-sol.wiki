@@ -1,6 +1,6 @@
 ```bash
-$ mkdir ethereum/data/genesis
-$ vi ethereum/data/genesis/first.json
+$ mkdir mydata/genesis
+$ vi mydata/genesis/first.json
 ```
 
 first.json:
